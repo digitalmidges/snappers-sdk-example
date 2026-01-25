@@ -15,10 +15,10 @@ target 'SnappersSdkExample' do
   pod 'SnappersSDK', '1.12.0'
 
   # Dependencies & Overrides
-  pod 'GoogleMaps', '~> 9.2.0'
+#  pod 'GoogleMaps', '~> 9.2.0'
   
   # CRITICAL: Overriding GeoFire to use a version compatible with Firebase 12/arm64
-  pod 'GeoFire', :git => 'https://github.com/digitalmidges/geofire-objc.git'
+#  pod 'GeoFire', :git => 'https://github.com/digitalmidges/geofire-objc.git'
 
 end
 

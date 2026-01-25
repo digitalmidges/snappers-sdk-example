@@ -1216,11 +1216,7 @@ PODS:
   - FBSDKLoginKit/Swift (6.5.2):
     - FBSDKCoreKit/Swift (~> 6.5.2)
     - FBSDKLoginKit/Login
-  - Firebase/CoreOnly (12.0.0):
-    - FirebaseCore (~> 12.0.0)
-  - Firebase/Database (12.0.0):
-    - Firebase/CoreOnly
-    - FirebaseDatabase (~> 12.0.0)
+  - Firebase (2.5.1)
   - FirebaseAppCheckInterop (12.0.0)
   - FirebaseAuth (12.0.0):
     - FirebaseAppCheckInterop (~> 12.0.0)
@@ -1316,12 +1312,9 @@ PODS:
     - FirebaseCoreExtension (~> 12.0.0)
     - GoogleUtilities/Environment (~> 8.1)
     - GTMSessionFetcher/Core (< 6.0, >= 3.4)
-  - GeoFire (5.0.1):
-    - GeoFire/Database (= 5.0.1)
-  - GeoFire/Database (5.0.1):
-    - Firebase/Database (< 13.0.0, > 7.0.0)
-    - GeoFire/Utils
-  - GeoFire/Utils (5.0.1)
+  - GeoFire (1.1.3):
+    - Firebase (~> 2.2)
+    - FirebaseOSX (~> 2.4)
   - Google-Maps-iOS-Utils (6.1.0):
     - GoogleMaps (~> 9.0)
   - GoogleDataTransport (10.1.0):
@@ -1510,8 +1503,6 @@ PODS:
   - UIImageView-Letters (1.1.4)
 
 DEPENDENCIES:
-  - GeoFire (from `https://github.com/digitalmidges/geofire-objc.git`)
-  - GoogleMaps (~> 9.2.0)
   - SnappersSDK (= 1.12.0)
 
 SPEC REPOS:
@@ -1543,6 +1534,7 @@ SPEC REPOS:
     - FirebaseSessions
     - FirebaseSharedSwift
     - FirebaseStorage
+    - GeoFire
     - Google-Maps-iOS-Utils
     - GoogleDataTransport
     - GoogleMaps
@@ -1573,15 +1565,6 @@ SPEC REPOS:
   https://github.com/Snappers-tv/SnappersSDKDist.git:
     - SnappersSDK
 
-EXTERNAL SOURCES:
-  GeoFire:
-    :git: https://github.com/digitalmidges/geofire-objc.git
-
-CHECKOUT OPTIONS:
-  GeoFire:
-    :commit: 64efaa695a1a2c9e7e2d627d5ee3ae3ee7a2ed1f
-    :git: https://github.com/digitalmidges/geofire-objc.git
-
 SPEC CHECKSUMS:
   abseil: a05cc83bf02079535e17169a73c5be5ba47f714b
   AWSCore: ee7594bda3132cde8666328bf9a09d8770c1c100
@@ -1591,7 +1574,7 @@ SPEC CHECKSUMS:
   EVReflection: 8124de482178d34ccd56473e16cd95990f9a1113
   FBSDKCoreKit: ada5c8a05188daefc9addb985c52b8a1b26da519
   FBSDKLoginKit: caa165495afa29a12324cb2307fe6e5b33783142
-  Firebase: 800d487043c0557d9faed71477a38d9aafb08a41
+  Firebase: 3565ea88b830f28f2c77ecc524622bc71a20d085
   FirebaseAppCheckInterop: c848d06a04030c9858ef0ae555b82035dbe470d0
   FirebaseAuth: 654e4de84787c45d7265599a651038e854ccb439
   FirebaseAuthInterop: 002da671896af5e8879ae117dc604ed240b86e80
@@ -1610,7 +1593,7 @@ SPEC CHECKSUMS:
   FirebaseSessions: 4e784acda213108aafef536535cdfc03504acc42
   FirebaseSharedSwift: 59266c22ccfcef604d725c034c568fa666ea9bda
   FirebaseStorage: 5603c913805b0eacc8e6853395e837ca5742e5f7
-  GeoFire: 12ad08b7b5007620d9457af4fe6f41681e29d5aa
+  GeoFire: 88535ea6f82cb0555fcea87b36b7c263a2900ae8
   Google-Maps-iOS-Utils: 0a484b05ed21d88c9f9ebbacb007956edd508a96
   GoogleDataTransport: aae35b7ea0c09004c3797d53c8c41f66f219d6a7
   GoogleMaps: 8a08005c702710ffba0e1c7b215f6655bc739db5
@@ -1639,6 +1622,6 @@ SPEC CHECKSUMS:
   SwipeCellKit: 3972254a826da74609926daf59b08d6c72e619ea
   UIImageView-Letters: f62db28076797adf3560ab7410647dc6899b9eef
 
-PODFILE CHECKSUM: be5f0eda7a9f822a765a28480a045d455a24b287
+PODFILE CHECKSUM: feaeb2aa4537dcd5fa905d7bfe48e6521f2770ec
 
 COCOAPODS: 1.16.2
