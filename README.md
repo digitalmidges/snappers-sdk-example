@@ -36,8 +36,8 @@ let snappersConfig = SnappersConfiguration(
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/digitalmidges/snappers-example.git
-   cd snappers-example
+   git clone https://github.com/digitalmidges/snappers-sdk-example.git
+   cd snappers-sdk-example
    ```
 
 2. Install CocoaPods dependencies:
