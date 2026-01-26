@@ -23,9 +23,6 @@ post_install do |installer|
       # Enables framework distribution for xcframework compatibility
       config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'YES'
 
-      
-      # Forces Swift 5.0 language mode for compatibility
-#      config.build_settings['SWIFT_VERSION'] = '5.0'
     end
   end
   
