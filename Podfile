@@ -27,7 +27,7 @@ post_install do |installer|
       config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'YES'
       
       # Enables Clang modules for proper header compilation
-      config.build_settings['CLANG_ENABLE_MODULES'] = 'YES'
+#      config.build_settings['CLANG_ENABLE_MODULES'] = 'YES'
       
       # Forces Swift 5.0 language mode for compatibility
       config.build_settings['SWIFT_VERSION'] = '5.0'
