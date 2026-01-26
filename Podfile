@@ -20,17 +20,12 @@ post_install do |installer|
       # Excludes arm64 architecture for iOS simulator (only use x86_64)
       config.build_settings['EXCLUDED_ARCHS[sdk=iphonesimulator*]'] = 'arm64'
       
-      # Builds only the active architecture, not all architectures
-      config.build_settings['ONLY_ACTIVE_ARCH'] = 'NO'
-      
       # Enables framework distribution for xcframework compatibility
       config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'YES'
-      
-      # Enables Clang modules for proper header compilation
-#      config.build_settings['CLANG_ENABLE_MODULES'] = 'YES'
+
       
       # Forces Swift 5.0 language mode for compatibility
-      config.build_settings['SWIFT_VERSION'] = '5.0'
+#      config.build_settings['SWIFT_VERSION'] = '5.0'
     end
   end
   
