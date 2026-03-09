@@ -1,6 +1,6 @@
 source 'https://github.com/Snappers-tv/HaishinKit.swift'
 source 'https://github.com/Snappers-tv/SnappersSDKDist.git'
-source 'https://github.com/CocoaPods/Specs.git'
+source 'https://cdn.cocoapods.org/'
 
 platform :ios, '16.0'
 
@@ -24,6 +24,21 @@ post_install do |installer|
       config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'YES'
 
     end
+  end
+
+  # Patch EVReflection for newer Swift compilers used by recent Xcode versions.
+  ev_reflectable = installer.sandbox.root + 'EVReflection/Source/EVReflectable.swift'
+  if File.exist?(ev_reflectable)
+    contents = File.read(ev_reflectable)
+    contents = contents.gsub(
+      'static public func == (lhs: EVReflectable, rhs: EVReflectable) -> Bool {',
+      'static public func == (lhs: Self, rhs: Self) -> Bool {'
+    )
+    contents = contents.gsub(
+      'static public func != (lhs: EVReflectable, rhs: EVReflectable) -> Bool {',
+      'static public func != (lhs: Self, rhs: Self) -> Bool {'
+    )
+    File.write(ev_reflectable, contents)
   end
   
   # Apply same settings to generated project targets
